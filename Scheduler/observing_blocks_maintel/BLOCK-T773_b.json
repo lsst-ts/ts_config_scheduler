@@ -1,0 +1,86 @@
+{
+  "name": "BLOCK-T773_b",
+  "program": "BLOCK-T773_b",
+  "constraints": [],
+  "scripts": [
+    {
+      "name": "maintel/mtrotator/move_rotator.py",
+      "standard": true,
+      "parameters": {
+        "angle": 0.0
+      }
+    },
+    {
+      "name": "maintel/take_calsys_flats_lsstcam.py",
+      "standard": false,
+      "parameters": {
+        "sequence_names": ["whitelight_empty_M1100L1"],
+        "config_overrides": {
+          "dac_value": 0.5,
+          "exposure_times": [10, 15, 30],
+          "n_flat": 2
+        },
+        "use_electrometer": "$use_electrometer",
+        "use_fiberspectrograph_blue": "$use_fiberspectrograph_blue",
+        "use_fiberspectrograph_red": "$use_fiberspectrograph_red",
+        "reason": "flat_matrix_M1100L1_NONE_dac_0.5",
+        "program": "$program"
+      }
+    },
+    {
+      "name": "maintel/take_image_lsstcam.py",
+      "standard": true,
+      "parameters": {
+        "image_type": "DARK",
+        "exp_times": [30],
+        "program": "$program",
+        "reason": "dark_between_flat_matrix"
+      }
+    },
+    {
+      "name": "maintel/take_calsys_flats_lsstcam.py",
+      "standard": false,
+      "parameters": {
+        "sequence_names": ["whitelight_empty_M1100L1"],
+        "config_overrides": {
+          "dac_value": 0.8,
+          "exposure_times": [10, 15, 30],
+          "n_flat": 2
+        },
+        "use_electrometer": "$use_electrometer",
+        "use_fiberspectrograph_blue": "$use_fiberspectrograph_blue",
+        "use_fiberspectrograph_red": "$use_fiberspectrograph_red",
+        "reason": "flat_matrix_M1100L1_NONE_dac_0.8",
+        "program": "$program"
+      }
+    },
+    {
+      "name": "maintel/take_image_lsstcam.py",
+      "standard": true,
+      "parameters": {
+        "image_type": "DARK",
+        "exp_times": [30],
+        "program": "$program",
+        "reason": "dark_between_flat_matrix"
+      }
+    },
+    {
+      "name": "maintel/take_calsys_flats_lsstcam.py",
+      "standard": false,
+      "parameters": {
+        "sequence_names": ["whitelight_empty_M1100L1"],
+        "config_overrides": {
+          "dac_value": 1.0,
+          "exposure_times": [10, 15, 30],
+          "n_flat": 2
+        },
+        "use_electrometer": "$use_electrometer",
+        "use_fiberspectrograph_blue": "$use_fiberspectrograph_blue",
+        "use_fiberspectrograph_red": "$use_fiberspectrograph_red",
+        "reason": "flat_matrix_M1100L1_NONE_dac_1.0",
+        "program": "$program"
+      }
+    }
+  ],
+  "configuration_schema": "$schema: http://json-schema.org/draft-07/schema#\ntitle: BLOCK-T773_b configuration\ndescription: Configuration for BLOCK-T773_b. Takes a dac_value x exptime (3x3) matrix of M1100L1 LED flats through NONE, y, and z filters.\ntype: object\nproperties:\n  program:\n    description: Name of program\n    type: string\n    default: BLOCK-T773_b\n  use_electrometer:\n    description: override for mtcalsys use_electrometer\n    type: boolean\n    default: False\n  use_fiberspectrograph_blue:\n    description: override for mtcalsys use_fiberspectrograph_blue\n    type: boolean\n    default: True\n  use_fiberspectrograph_red:\n    description: override for mtcalsys use_fiberspectrograph_red\n    type: boolean\n    default: True\n"
+}
