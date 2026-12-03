@@ -28,6 +28,16 @@
       }
     },
     {
+      "name": "maintel/take_image_lsstcam.py",
+      "standard": true,
+      "parameters": {
+        "image_type": "DARK",
+        "exp_times": [30],
+        "program": "$program",
+        "reason": "dark_between_flat_matrix"
+      }
+    },
+    {
       "name": "maintel/take_calsys_flats_lsstcam.py",
       "standard": false,
       "parameters": {
@@ -42,6 +52,16 @@
         "use_fiberspectrograph_red": "$use_fiberspectrograph_red",
         "reason": "flat_matrix_M1100L1_NONE_dac_0.8",
         "program": "$program"
+      }
+    },
+    {
+      "name": "maintel/take_image_lsstcam.py",
+      "standard": true,
+      "parameters": {
+        "image_type": "DARK",
+        "exp_times": [30],
+        "program": "$program",
+        "reason": "dark_between_flat_matrix"
       }
     },
     {
