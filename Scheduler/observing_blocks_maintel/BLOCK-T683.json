@@ -34,6 +34,9 @@
                 "sequence_names": ["laser_functional"],
                 "config_tcs": false,
                 "use_camera": false,
+                "use_fiberspectrograph_red": true,
+                "use_fiberspectrograph_blue": true,
+                "take_fiber_dark": true,
                 "ignore": "$ignore"
             }
         },
@@ -199,6 +202,9 @@
                 "config_tcs": false,
                 "use_camera": false,
                 "use_electrometer":true,
+                "use_fiberspectrograph_red": false,
+                "use_fiberspectrograph_blue": false,
+                "take_fiber_dark": false,
                 "ignore": "$ignore"
             }
         },
