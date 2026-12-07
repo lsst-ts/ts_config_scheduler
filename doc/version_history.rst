@@ -6,6 +6,15 @@ Version History
 
 .. towncrier release notes start
 
+v0.5.5 (2026-12-07)
+===================
+
+New Features
+------------
+
+- Change the initial alignment block, BLOCK-T539, to do a thermal prealignment step instead of the heaxopod alignment. (`rso-1249 <https://rubinobs.atlassian.net//browse/rso-1249>`_)
+
+
 v0.5.4 (2026-11-27)
 ===================
 
