@@ -1,0 +1,1 @@
+Change the initial alignment block, BLOCK-T539, to do a thermal prealignment step instead of the heaxopod alignment.
