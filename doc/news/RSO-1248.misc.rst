@@ -1,0 +1,1 @@
+Updated fiberspectrograph settings in Weekly Laser/CBP script.
