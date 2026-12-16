@@ -1,0 +1,1 @@
+Lowered the maximum altitude of the blob, long gaps (triplets) and greedy LSST surveys to 76 deg to avoid long slews near zenith; DDF, Roman and ToO surveys keep the 86.5 deg limit.
