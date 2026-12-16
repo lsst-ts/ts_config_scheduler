@@ -1,0 +1,1 @@
+Added a ``for_simulation`` option (default False) to ``get_scheduler`` in the LSST survey configurations, forwarded to the ToO surveys so simulations can use the ToO setup meant for simulated events.

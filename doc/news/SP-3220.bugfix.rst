@@ -1,0 +1,1 @@
+Fixed the LSST survey scheduler configuration so the queue manager is attached to the ``CoreScheduler``, re-checking rotator limits and slew time when the queue is served.
