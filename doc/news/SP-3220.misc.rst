@@ -1,1 +1,0 @@
-Renamed ``safety_mask_params`` to ``standard_mask_params`` in the AOS stability and minimal field survey configurations, following the ``safety_masks`` to ``standard_masks`` rename in ts_fbs_utils. No change in behavior.

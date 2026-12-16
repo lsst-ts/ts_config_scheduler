@@ -1,1 +1,0 @@
-Added the DDF array generation script for BLOCK-430 (``Scheduler/ddf_gen/lsst_ddf_gen_block_430.py``), with the DDF start MJD fixed at 61220.5 so the generated array and its hash stay stable when the survey start date changes.
