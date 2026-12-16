@@ -1,1 +1,0 @@
-Added per-survey cloud extinction limits to the LSST surveys, replacing the queue manager cloud mask: ToO (3.0 mag) and DDF (1.5 mag) surveys got a cloud extinction mask and an ``ExtinctionLimitDetailer``, Roman on-season (2.0), Roman off-season (1.8), long gaps and blobs (2.0) and near-sun twilight (3.0) surveys got an extinction limit, while greedy surveys have no limit.

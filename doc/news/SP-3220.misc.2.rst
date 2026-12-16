@@ -1,1 +1,0 @@
-Removed the work around that avoided propagating the 38s exposures to the non-u band visits, which is now handled directly in ts_fbs_utils.

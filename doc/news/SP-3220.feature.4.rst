@@ -1,1 +1,0 @@
-Added template surveys to the LSST survey configuration (30s exposures, 38s in u, seeing <= 1.2" at zenith, max altitude 76 deg, extinction limit 1.0 mag), collecting up to 6 templates per band pair over the first two years of the survey.
