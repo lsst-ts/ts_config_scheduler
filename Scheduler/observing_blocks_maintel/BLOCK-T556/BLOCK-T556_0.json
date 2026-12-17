@@ -14,7 +14,7 @@
             "name": "maintel/take_calsys_flats_lsstcam.py",
             "standard": false,
             "parameters": {
-                "sequence_names": ["whitelight_u_24_M385L3"],
+                "sequence_names": ["whitelight_u_24_M365L3"],
                 "use_electrometer": "$use_electrometer",
                 "use_fiberspectrograph_blue": "$use_fiberspectrograph_blue",
                 "use_fiberspectrograph_red": "$use_fiberspectrograph_red",
