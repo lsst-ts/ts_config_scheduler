@@ -18,7 +18,7 @@
                 "use_electrometer": "$use_electrometer",
                 "use_fiberspectrograph_blue": "$use_fiberspectrograph_blue",
                 "use_fiberspectrograph_red": "$use_fiberspectrograph_red",
-                "reason": "single_led_flat_M385L3",
+                "reason": "single_led_flat_M365L3",
                 "program": "$program"
             }
         },
