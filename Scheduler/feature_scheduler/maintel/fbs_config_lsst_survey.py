@@ -36,7 +36,7 @@ from rubin_scheduler.scheduler.schedulers import BaseQueueManager, CoreScheduler
 from rubin_scheduler.scheduler.surveys import ScriptedSurvey
 from rubin_scheduler.utils import DEFAULT_NSIDE
 
-CAMERA_ROT_LIMITS = (-80.0, 80.0)
+CAMERA_ROT_LIMITS = (-70.0, 70.0)
 SURVEY_START_MJD = lsst_footprints.SURVEY_START_MJD
 
 
@@ -190,7 +190,7 @@ def get_scheduler(for_simulation=False) -> tuple[int, CoreScheduler]:
     # Set up DDF survey:
     # Parameters for DDF and Roman  dithers
     camera_ddf_rot_limit = 55  # Rotator limit for DDF (degrees) .. 75
-    camera_ddf_rot_per_visit = 3.0  # small rotation per visit (degrees) .. 3
+    camera_ddf_rot_per_visit = -3.0  # small rotation per visit (degrees) .. 3
     max_dither = 0.2  # Max radial dither for DDF (degrees)
     per_night = False  # Dither DDF per night (True) or per visit (False)
     ddf_extinction = 1.5  # DDF cloud extinction to mask
