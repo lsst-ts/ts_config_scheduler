@@ -6,6 +6,22 @@ Version History
 
 .. towncrier release notes start
 
+v0.6.2 (2026-12-23)
+===================
+
+New Features
+------------
+
+- Added BLOCK-T773_a and BLOCK-T773_b for taking a dac_value x exptime flat matrix with the M365L3 (NONE, u, g filters) and M1100L1 (NONE, y, z filters) LEDs respectively. (`BLOCK-T773 <https://rubinobs.atlassian.net//browse/BLOCK-T773>`_)
+- Add BLOCK-T777 to test for u band phosphorescence. (`BLOCK-T777 <https://rubinobs.atlassian.net//browse/BLOCK-T777>`_)
+
+
+Other Changes and Additions
+---------------------------
+
+- Changed the u band flat sequence names in other scripts that used M385L3. (`BLOCK-T773 <https://rubinobs.atlassian.net//browse/BLOCK-T773>`_)
+
+
 v0.6.0 (2026-12-16)
 ===================
 
