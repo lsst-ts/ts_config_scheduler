@@ -1,0 +1,93 @@
+{
+  "name": "BLOCK-T777",
+  "program": "BLOCK-T777",
+  "constraints": [],
+  "scripts": [
+    {
+      "name": "maintel/mtrotator/move_rotator.py",
+      "standard": true,
+      "parameters": {
+        "angle": 0.0
+      }
+    },
+    {
+      "name": "maintel/take_image_lsstcam.py",
+      "standard": true,
+      "parameters": {
+        "image_type": "DARK",
+        "exp_times": 30,
+        "nimages": 2,
+        "program": "$program",
+        "reason": "dark_before_illumination"
+      }
+    },
+    {
+      "name": "maintel/take_calsys_flats_lsstcam.py",
+      "standard": false,
+      "parameters": {
+        "sequence_names": ["whitelight_empty_M365L3"],
+        "config_overrides": {
+          "dac_value": 1.0,
+          "exposure_times": [30, 30],
+          "n_flat": 2
+        },
+        "use_electrometer": "$use_electrometer",
+        "use_fiberspectrograph_blue": "$use_fiberspectrograph_blue",
+        "use_fiberspectrograph_red": "$use_fiberspectrograph_red",
+        "reason": "illumination_M365L3",
+        "program": "$program"
+      }
+    },
+    {
+      "name": "maintel/take_image_lsstcam.py",
+      "standard": true,
+      "parameters": {
+        "image_type": "DARK",
+        "nimages": 20,
+        "exp_times": 10,
+        "program": "$program",
+        "reason": "dark_post_illumination"
+      }
+    },
+    {
+      "name": "maintel/take_image_lsstcam.py",
+      "standard": true,
+      "parameters": {
+        "image_type": "DARK",
+        "exp_times": 30,
+        "nimages": 2,
+        "program": "$program",
+        "reason": "dark_before_illumination"
+      }
+    },
+    {
+      "name": "maintel/take_calsys_flats_lsstcam.py",
+      "standard": false,
+      "parameters": {
+        "sequence_names": ["whitelight_empty_M365L3"],
+        "config_overrides": {
+          "dac_value": 1.0,
+          "exposure_times": [30, 30],
+          "n_flat": 2
+        },
+        "use_electrometer": "$use_electrometer",
+        "use_fiberspectrograph_blue": "$use_fiberspectrograph_blue",
+        "use_fiberspectrograph_red": "$use_fiberspectrograph_red",
+        "reason": "illumination_M365L3",
+        "program": "$program"
+      }
+    },
+    {
+      "name": "maintel/take_image_lsstcam.py",
+      "standard": true,
+      "parameters": {
+        "image_type": "DARK",
+        "nimages": 20,
+        "exp_times": 10,
+        "program": "$program",
+        "reason": "dark_post_illumination"
+      }
+    }
+  ],
+  "configuration_schema": "$schema: http://json-schema.org/draft-07/schema#\ntitle: BLOCK-T777 configuration\ndescription: Configuration for BLOCK-T777. M365L3 LED flats with darks.\ntype: object\nproperties:\n  program:\n    description: Name of program\n    type: string\n    default: BLOCK-T777\n  use_electrometer:\n    description: override for mtcalsys use_electrometer\n    type: boolean\n    default: False\n  use_fiberspectrograph_blue:\n    description: override for mtcalsys use_fiberspectrograph_blue\n    type: boolean\n    default: True\n  use_fiberspectrograph_red:\n    description: override for mtcalsys use_fiberspectrograph_red\n    type: boolean\n    default: True\n"
+}
